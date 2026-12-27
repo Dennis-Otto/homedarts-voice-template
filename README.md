@@ -39,7 +39,7 @@ You need an account on [GitHub](https://github.com/signup), which costs nothing.
 GitHub now looks at your voice as HomeDarts does when somebody loads it. **Come back to your page after two minutes and load it again:**
 
 - **This guide is gone, and the page of your voice is there?** Then it is shared, with samples, its licence and its address.
-- **The guide is still there?** Open [Actions](../../actions). A yellow dot means that it still works. A red cross means that something is wrong with the file: select the line, and you read in plain words what to do. Nobody loads the voice meanwhile.
+- **The guide is still there?** Open [Actions](../../actions). A yellow dot means that it still works. A red cross means that something is wrong with the file: select the line, and you read in plain words what to do.
 
 ## 4. Try it, and tell others
 
@@ -69,7 +69,8 @@ HomeDarts never puts sounds of ElevenLabs into the file, only the recipe. What E
 | At ElevenLabs | Can I share its recipe? |
 | --- | --- |
 | A voice of the *Voice Library* | Yes. Whoever records it needs a paid plan there |
-| One that you have made with *Voice Design*, or a clone | No. Nobody else has it, and its name may say who it is |
+| One that you have made with *Voice Design* | No. Nobody else has it |
+| A clone of a voice | No. Nobody else has it, and its name may say who it is |
 | A *default voice* | No. ElevenLabs [switches them off](https://elevenlabs.io/docs/overview/capabilities/voices) on December 31, 2026 |
 
 **With a free account, there is hardly anything to share,** as it can't use the library in Home Assistant. What you have recorded goes on speaking at your home. If you show it to others, such as in a video of your evening, two things hold for the free plan: nobody may earn money with it, and [`elevenlabs.io` has to be in the title](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform).
@@ -89,6 +90,7 @@ You can't take a licence back from those who have the voice already.
 
 ## Something is wrong?
 
+- **A yellow dot.** The check takes about two minutes. Your release is public already while it runs.
 - **A red cross.** The release is a draft again. Open [Releases](../../releases), select the pencil beside it, remove the old file, drop the right one there, and select **Publish release** again.
 - **"HomeDarts can't check a voice".** Nothing is wrong with yours. Publish the release again tomorrow.
 - **The page doesn't change.** Open **Actions → Share my voice → Run workflow**, and enter the tag of your release, such as `1`.

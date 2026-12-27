@@ -39,7 +39,7 @@ Du brauchst ein Konto bei [GitHub](https://github.com/signup), das nichts kostet
 GitHub sieht sich deine Stimme jetzt so an wie HomeDarts, wenn jemand sie lädt. **Komm nach zwei Minuten auf deine Seite zurück und lade sie neu:**
 
 - **Die Anleitung ist weg, und die Seite deiner Stimme ist da?** Dann ist sie geteilt, mit Hörproben, ihrer Lizenz und ihrer Adresse.
-- **Die Anleitung ist noch da?** Öffne [Actions](../../actions). Ein gelber Punkt heißt, dass es noch läuft. Ein rotes Kreuz heißt, dass mit der Datei etwas nicht stimmt: Wähle die Zeile, und du liest in einfachen Worten auf Englisch, was zu tun ist. Solange lädt niemand die Stimme.
+- **Die Anleitung ist noch da?** Öffne [Actions](../../actions). Ein gelber Punkt heißt, dass es noch läuft. Ein rotes Kreuz heißt, dass mit der Datei etwas nicht stimmt: Wähle die Zeile, und du liest in einfachen Worten auf Englisch, was zu tun ist.
 
 ## 4. Probier sie aus und erzähl davon
 
@@ -69,7 +69,8 @@ HomeDarts legt nie Aufnahmen von ElevenLabs in die Datei, nur das Rezept. Was El
 | Bei ElevenLabs | Kann ich ihr Rezept teilen? |
 | --- | --- |
 | Eine Stimme der *Voice Library* | Ja. Wer sie aufnimmt, braucht dort ein bezahltes Abo |
-| Eine, die du mit *Voice Design* gemacht hast, oder ein Klon | Nein. Niemand sonst hat sie, und ihr Name kann verraten, wer es ist |
+| Eine, die du mit *Voice Design* gemacht hast | Nein. Niemand sonst hat sie |
+| Der Klon einer Stimme | Nein. Niemand sonst hat ihn, und sein Name kann verraten, wer es ist |
 | Eine *Default Voice* | Nein. ElevenLabs [schaltet sie](https://elevenlabs.io/docs/overview/capabilities/voices) am 31. Dezember 2026 ab |
 
 **Mit einem kostenlosen Konto gibt es kaum etwas zu teilen,** denn damit geht die Bibliothek in Home Assistant nicht. Was du aufgenommen hast, spricht bei dir zu Hause weiter. Zeigst du es anderen, etwa in einem Video von eurem Abend, gilt beim kostenlosen Tarif zweierlei: Niemand darf damit Geld verdienen, und [`elevenlabs.io` muss im Titel stehen](https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform).
@@ -89,6 +90,7 @@ Wer die Stimme schon hat, dem kannst du die Lizenz nicht mehr wegnehmen.
 
 ## Etwas klappt nicht?
 
+- **Ein gelber Punkt.** Die Prüfung dauert etwa zwei Minuten. Dein Release ist währenddessen schon öffentlich.
 - **Ein rotes Kreuz.** Das Release ist wieder ein Entwurf. Öffne [Releases](../../releases), wähle den Stift daneben, nimm die alte Datei heraus, zieh die richtige hinein und wähle noch einmal **Publish release**.
 - **„HomeDarts can’t check a voice“.** An deiner Stimme liegt es nicht. Veröffentliche das Release morgen noch einmal.
 - **Die Seite ändert sich nicht.** Öffne **Actions → Share my voice → Run workflow** und trage das Tag deines Releases ein, etwa `1`.
