@@ -16,8 +16,10 @@ on:
 
 permissions: {}
 
+# One release after the other, but several voices side by side: GitHub would drop all but one of
+# those that wait.
 concurrency:
-  group: share
+  group: share-${{ github.event.release.tag_name || inputs.tag }}
 
 env:
   TAG: ${{ github.event.release.tag_name || inputs.tag }}
@@ -112,15 +114,24 @@ jobs:
       - name: Write its page
         run: |
           page="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/tag/$TAG"
-          python3 .github/voice/voice.py tell "$RUNNER_TEMP/voice" . --page "$page"
-          if [ -n "$(git status --porcelain)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          gh auth setup-git
+          # Another voice may write the page at the same moment: then it is written once more, on top.
+          for try in 1 2 3 4 5 none; do
+            if [ "$try" = none ]; then
+              echo "::error::The voice is shared, but its page couldn't be written. Open Actions, Share my voice, Run workflow, and enter the tag of the release."
+              exit 1
+            fi
+            git fetch --quiet origin "$BRANCH"
+            git reset --quiet --hard FETCH_HEAD
+            python3 .github/voice/voice.py tell "$RUNNER_TEMP/voice" . --page "$page"
+            if [ -z "$(git status --porcelain)" ]; then break; fi
             git add --all
             git commit --quiet --message "Share $(jq -r .name "$RUNNER_TEMP/voice/voice.json")"
-            gh auth setup-git
-            git push --quiet origin "HEAD:$BRANCH"
-          fi
+            if git push --quiet origin "HEAD:$BRANCH"; then break; fi
+            sleep "$((try * 3))"
+          done
           {
             echo "## Your voice is shared"
             echo
