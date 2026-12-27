@@ -105,7 +105,7 @@ You can't take a licence back from those who have the voice already.
 | `voices/` | Comes with your first release: what HomeDarts knows of your voice, in `voice.json`, and its samples |
 | `.github/` | The check, and once a month at most a pull request that keeps its tools current |
 
-One page can have several voices: give each a release of its own, such as `lea-1` and `sam-1`. HomeDarts then loads the newest one from the address of the page, and each of the others from the address of its release.
+One page can have several voices: give each a release of its own, such as `lea-1` and `sam-1`, and count each on its own: the next version of the first is `lea-2`. HomeDarts then loads the newest one from the address of the page, and each of the others from the address of its release.
 
 ## Licence
 

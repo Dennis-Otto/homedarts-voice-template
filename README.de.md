@@ -105,7 +105,7 @@ Wer die Stimme schon hat, dem kannst du die Lizenz nicht mehr wegnehmen.
 | `voices/` | Kommt mit deinem ersten Release: was HomeDarts von deiner Stimme weiß, in `voice.json`, und ihre Hörproben |
 | `.github/` | Die Prüfung und höchstens einmal im Monat ein Pull Request, der ihre Werkzeuge aktuell hält |
 
-Eine Seite kann mehrere Stimmen haben: Gib jeder ein eigenes Release, etwa `lea-1` und `sam-1`. HomeDarts lädt dann von der Adresse der Seite die neueste und jede andere von der Adresse ihres Releases.
+Eine Seite kann mehrere Stimmen haben: Gib jeder ein eigenes Release, etwa `lea-1` und `sam-1`, und zähle jede für sich: Die nächste Version der ersten ist `lea-2`. HomeDarts lädt dann von der Adresse der Seite die neueste und jede andere von der Adresse ihres Releases.
 
 ## Lizenz
 
